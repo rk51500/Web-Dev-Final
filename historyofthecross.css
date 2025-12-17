@@ -1,0 +1,180 @@
+ {    
+    box-sizing: border-box;
+}
+
+body {
+    background: #fae9bb;
+    margin: 0;
+    padding: 1%;
+    font-size: 16px; 
+}
+
+.header {
+    display: flex;              
+    align-items: center;        
+    gap: 2%;                  
+    padding: 2%;
+    flex-wrap: wrap;
+}
+
+.logo {
+    width: 5vw; 
+    min-width: 50px; 
+    max-width: 80px; 
+    height: auto;
+}
+
+h1 {
+    margin: 0;  
+    font-size: clamp(1.5rem, 4vw, 3rem); 
+    font-family: "Apple Chancery", cursive; 
+    color: #8a3324;
+    line-height: 1.2;
+}
+
+nav {
+    font-family: "Apple Chancery", cursive;
+    font-size: clamp(1rem, 1.5vw, 1.3rem); 
+    width: 100%;
+    margin-top: 1%;
+}
+
+nav ul {
+ list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+}
+
+nav li {
+    margin-bottom: 1%;
+}
+
+nav a {
+    color: #8a3324; 
+    text-decoration: none;
+    padding: 0.5em;
+    display: inline-block;
+}
+
+nav a:hover {
+    text-decoration: underline;  
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2% 3%;
+    width: 100%;
+}
+
+.heroimage {
+    text-align: center;
+    margin: 3% 0;
+    width: 100%;
+}
+   
+.heroimage img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+h2 {
+    margin: 2% 0;
+    font-size: clamp(1.3rem, 2.5vw, 2rem); 
+    color: #8a3324;
+    line-height: 1.3;
+}
+
+p {
+    font-family: "Calisto MT", serif;
+    color: #010203;
+    font-size: clamp(1rem, 1.5vw, 1.2rem); 
+    line-height: 1.6;
+    margin: 1.5% 0;
+}
+
+strong {
+    font-weight: bold;
+}
+
+main a {
+    font-family: "Apple Chancery", cursive;
+    font-size: clamp(1rem, 1.5vw, 1.3rem); 
+    color: #8a3324;
+    text-decoration: none;
+    word-break: break-word;
+    display: inline-block;
+    margin: 1% 0;
+}
+
+main a:hover {
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3%;
+    }
+    
+    .logo {
+        width: 15vw;
+        min-width: 60px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    nav li {
+        display: block;
+        margin-bottom: 2%;
+    }
+    
+    nav a {
+        display: block;
+        padding: 1em 0.5em;
+    }
+    
+    main {
+        padding: 3% 4%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        padding: 2%;
+    }
+    
+    .header {
+        padding: 3%;
+    }
+    
+    .logo {
+        width: 20vw;
+    }
+    
+    main {
+        padding: 4% 5%;
+    }
+    
+    .heroimage {
+        margin: 5% 0;
+    }
+}
+
+@media screen and (min-width: 1400px) {
+    body {
+        font-size: 18px; /* Slightly larger base font */
+    }
+    main {
+        padding: 2% 5%;
+    }
+}
